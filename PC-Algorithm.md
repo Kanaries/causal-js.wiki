@@ -1,6 +1,6 @@
 # PC algorithm
 
-PC infers adjacencies and arrow directions by testing conditional independence between pairs of observed variables. Under its assumptions and with exact independence information, PC recovers a completed partially directed acyclic graph (CPDAG) representing the Markov equivalence class of the causal DAG. DAGs in the same class imply the same conditional independences. [Colombo and Maathuis, 2014](https://www.jmlr.org/papers/v15/colombo14a.html)
+PC infers adjacencies and arrow directions by testing conditional independence between pairs of observed variables. Under its assumptions and with exact independence information, PC recovers a completed partially directed acyclic graph (CPDAG) representing the Markov equivalence class of the causal DAG. DAGs in the same class imply the same conditional independences. [Spirtes and Glymour, 1991](https://doi.org/10.1177/089443939100900106) · [Colombo and Maathuis, 2014](https://www.jmlr.org/papers/v15/colombo14a.html)
 
 ## When to use PC
 
@@ -16,7 +16,9 @@ Use PC when an acyclic causal model is appropriate, the modeled variables have n
 
 ## Runnable example
 
-Install `@kanaries/causal`, save the example as `pc-example.mjs`, and run `node pc-example.mjs`. The sample uses a fixed seed and generates `Z` as a function of two independent Gaussian causes `X` and `Y`, plus independent noise.
+The sample uses a fixed seed and generates `Z` as a function of two independent Gaussian causes `X` and `Y`, plus independent noise.
+
+Save the example as `pc-example.mjs` in `packages/causal`, then run `node pc-example.mjs`. [Example setup](https://github.com/Kanaries/causal-js/wiki#run-the-examples)
 
 ```js
 import { DenseMatrix, FisherZTest, pc } from "@kanaries/causal";

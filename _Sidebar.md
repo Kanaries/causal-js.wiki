@@ -1,0 +1,6 @@
+- [Home](https://github.com/Kanaries/causal-js/wiki)
+- [PC algorithm](https://github.com/Kanaries/causal-js/wiki/PC-Algorithm)
+- [Supported algorithms](https://github.com/Kanaries/causal-js#supported-algorithms)
+- [End-to-end workflow](https://github.com/Kanaries/causal-js/blob/main/docs/tasks/end-to-end-workflow.md)
+- [Complete ID](https://github.com/Kanaries/causal-js/blob/main/docs/tasks/id-identification.md)
+- [Graph IR format](https://github.com/Kanaries/causal-js/blob/main/docs/graph-ir-format.md)
